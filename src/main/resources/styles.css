@@ -1,0 +1,113 @@
+/* Fondo general */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #583c79;
+}
+
+/* Contenedor principal */
+.main-border-pane {
+    -fx-padding: 10;
+}
+
+/* Fondo detrás del TabPane */
+.stack-content {
+    -fx-background-color: #583c79;
+}
+
+/* Título */
+.title-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 15 15 15;
+    -fx-text-fill: #ffffff;
+}
+
+/* ---------- TabPane ---------- */
+
+/* Fondo transparente para TabPane */
+.custom-tab-pane {
+    -fx-background-color: transparent;
+}
+
+/* Fondo transparente para área de pestañas */
+.tab-pane .tab-header-area,
+.tab-pane .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+/* Margen interno de contenido */
+.tab-pane .tab-content-area {
+    -fx-background-color: transparent;
+    -fx-padding: 4 5 4 5;
+}
+
+/* Apariencia de pestañas */
+.tab-pane .tab {
+    -fx-background-color: #d1c4e9;
+    -fx-background-radius: 6 6 0 0;
+    -fx-padding: 3 10 3 10;
+}
+
+/* Pestaña seleccionada */
+.tab-pane .tab:selected {
+    -fx-background-color: #ffffff;
+}
+
+/* Quitar borde azul al enfocar cualquier pestaña */
+:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* Contenedor de pestañas */
+.tab-container {
+    -fx-background-color: transparent;
+}
+
+/* ---------- Tabla ---------- */
+
+/* Estilo general de la tabla */
+.styled-table {
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 1;
+}
+
+/* Encabezado de la tabla */
+.styled-table .column-header-background {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 10 10 0 0;
+}
+
+/* Celdas de la tabla */
+.styled-table .table-cell,
+.styled-table .table-row-cell {
+    -fx-text-fill: black;
+}
+
+/* ---------- Formulario ---------- */
+
+/* Etiquetas de formulario */
+.form-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Campos de texto */
+.text-field {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+/* ---------- Botones ---------- */
+.button {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+}
+
+/* Efecto hover para botones */
+.button:hover {
+    -fx-background-color: #f2f2f2;
+}

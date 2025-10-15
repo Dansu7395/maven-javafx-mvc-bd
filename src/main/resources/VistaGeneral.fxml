@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.fxml.FXMLLoader?> 
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" styleClass="main-border-pane">
+
+    <top>
+        <Label text="Sistema Académico" styleClass="title-label" BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+            <StackPane styleClass="stack-content">
+                <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE" styleClass="custom-tab-pane">
+                    <tabs>
+                        <Tab text="Estudiantes" fx:id="estudiantesTab">
+                            </Tab> 
+                        
+                        <Tab text="Profesores" fx:id="profesoresTab">
+                            </Tab>
+
+                        <Tab text="Cursos" fx:id="cursosTab">
+                            </Tab>
+                    </tabs>
+                </TabPane>
+            </StackPane>
+        </center>
+</BorderPane>
